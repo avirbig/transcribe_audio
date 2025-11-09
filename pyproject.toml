@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "transcribe-audio-cli"
+version = "0.1.0"
+description = "Offline transcription CLI with optional diarization and subject-based organization."
+readme = "README.md"
+authors = [{ name = "Your Name" }]
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "faster-whisper>=1.0",
+    "click>=8.1",
+    "rich>=13.7",
+    "pydantic>=2.5",
+    "pydub>=0.25",
+    "soundfile>=0.12",
+    "typing-extensions>=4.8"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "ruff>=0.5"
+]
+diarization = [
+    "pyannote.audio>=3.1",
+    "torch>=2.2",
+    "torchaudio>=2.2",
+    "huggingface-hub>=0.19"
+]
+
+[project.scripts]
+transcribe-audio = "transcribe_audio.cli:app"

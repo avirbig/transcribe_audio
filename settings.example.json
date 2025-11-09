@@ -1,0 +1,22 @@
+{
+  "model_size": "large-v3",
+  "device": "auto",
+  "compute_type": "int8",
+  "language": "auto",
+  "initial_prompt": "",
+  "default_subject": "uncategorized",
+  "output_root": "subjects",
+  "output_formats": ["txt", "srt", "json"],
+  "word_timestamps": false,
+  "beam_size": 5,
+  "vad_threshold": null,
+  "chunk_length": 30,
+  "diarization": {
+    "enabled": false,
+    "pipeline": "pyannote/speaker-diarization-3.1",
+    "auth_token_env": "HUGGING_FACE_HUB_TOKEN",
+    "min_speakers": null,
+    "max_speakers": null,
+    "device": null
+  }
+}

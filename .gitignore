@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.envrc
+.DS_Store
+subjects/
+outputs/
+model-cache/
+
+# ignore build/install metadata
+*.egg-info/
+# local settings
+settings.json
+# local Hugging Face token (keep it out of VCS)
+.hf_token
